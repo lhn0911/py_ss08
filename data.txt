@@ -1,0 +1,5 @@
+Dòng 1: Python là ngôn ngữ lập trình mạnh mẽ
+Dòng 2: Xử lý file là kỹ năng quan trọng
+Dòng 3: JSON giúp trao đổi dữ liệu dễ dàng
+Dòng 4: Context manager giúp quản lý tài nguyên
+Dòng 5: Bài tập này giúp thực hành file và JSON
